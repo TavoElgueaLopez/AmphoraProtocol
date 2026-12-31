@@ -3228,8 +3228,8 @@ crypto-browserify@3.12.0:
 
 crypto-js@^3.1.9-1:
   version "3.3.0"
-  resolved "https://patch.socket.dev/patch/npm/crypto-js/3.3.0/eb004f32-2d17-4353-a962-a797f2924772/13cf298e-c984-4a56-a049-bc5a6364b2c5/crypto-js-3.3.0.tgz#70d15ec5d8a2344751e88327a50d41272bde3a46"
-  integrity sha512-xJP3Obwr35rtWTUoyQM4aPsUaGkfZsm9rqSirPIz4ZQZU23B3NUh6yrMRGLzeosVuddQz/v5JNOUH/m5ZVtNsQ==
+  resolved "https://patch.socket.dev/patch/npm/crypto-js/3.3.0/adcc7bed-8e78-41da-b1f5-103feec7307b/9eaab0b9-5080-47ee-aa8e-0b78479ed3f6/crypto-js-3.3.0.tgz#c157055afe726be915f49e3d2277b26a01d456cc"
+  integrity sha512-o0zGHmaOw9Q8IoafebAtDc0+hfVn2A0hl2tXOQKy+t1Ok8KPdO5SPcWo5G3oFppLbshKee6PCwMLYnRtG8pHgA==
 
 css-loader@^6.5.1:
   version "6.7.1"
@@ -7866,8 +7866,8 @@ proper-lockfile@^4.1.1:
 
 proxy-addr@~2.0.7:
   version "2.0.7"
-  resolved "https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.7.tgz"
-  integrity sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==
+  resolved "https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/ed4f39ad-e8eb-4d33-a899-74761e723432/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz#3acd75939b37deee24d6ff9905f698310914a073"
+  integrity sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==
   dependencies:
     forwarded "0.2.0"
     ipaddr.js "1.9.1"
@@ -8581,8 +8581,8 @@ setprototypeof@1.2.0:
 
 sha.js@^2.4.0, sha.js@^2.4.8:
   version "2.4.11"
-  resolved "https://registry.npmjs.org/sha.js/-/sha.js-2.4.11.tgz"
-  integrity sha512-QMEp5B7cftE7APOjk5Y6xgrbWu+WkLVQwk8JNjZ8nKRciZaByEW6MubieAiToS7+dwvrjGhH8jRXz3MVd0AYqQ==
+  resolved "https://patch.socket.dev/patch/npm/sha.js/2.4.11/977f3311-a1c5-433c-a1aa-4a8749b8a668/0bf38d11-1415-4cdf-bce2-8ae9985cc913/sha.js-2.4.11.tgz#cdc1064ef4bebad078309eea5fa48db0b4b3e247"
+  integrity sha512-IwbC6S3R38F1XuokqbHCmfowy157AgKUpuIM7/cVo4QrWOd2EKSgR+u/p4+mx2bHyrorHWac+gXg6/O1jvJjTQ==
   dependencies:
     inherits "^2.0.1"
     safe-buffer "^5.0.1"
@@ -9595,8 +9595,8 @@ unbox-primitive@^1.0.2:
 
 underscore@1.9.1:
   version "1.9.1"
-  resolved "https://registry.npmjs.org/underscore/-/underscore-1.9.1.tgz"
-  integrity sha512-5/4etnCkd9c8gwgowi5/om/mYO5ajCaOgdzj/oW+0eQV9WxKBDZw5+ycmKmeaTXjInS/W0BzpGLo2xR2aBwZdg==
+  resolved "https://patch.socket.dev/patch/npm/underscore/1.9.1/6322d0d9-e347-493e-9731-e64ae31a1e5f/652c897a-9cd9-41d1-a061-c380c65bc8d0/underscore-1.9.1.tgz#03dd8d3b77f5b373a2d7a440fde3db9f604214ae"
+  integrity sha512-84JR21/UHPvbHIIWoooa9TsXR21SvHarsEl9UBI6XCT4l/9uzMBvW1N+g28QhEYLa5UzFENEpjvyqQ7vVuDQ7A==
 
 undici@^5.4.0:
   version "5.4.0"
